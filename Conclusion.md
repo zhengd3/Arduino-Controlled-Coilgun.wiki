@@ -1,3 +1,0 @@
-# Conclusion
-
-Overall, we have a very great experience working on this project. At the beginning of the project, we didn’t know how to prepare or take thing into consideration for this project, so as we continue to work on this, it teaches us what to account for, and what to consider before we start doing it and potentially waste a lot of time. Currently there are only 2 segments of coils for this project, this is due to the fact that we don’t want it to be very powerful and hurt anyone when demonstrating, so in the future, we might consider adding more segments of coils and see how powerful it is.
