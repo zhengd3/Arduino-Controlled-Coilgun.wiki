@@ -15,3 +15,6 @@ Before we get into the objective for our project, let’s talk about what is a c
 # Objective
 
 Now that we have a basic understanding of what a coilgun is, let talk about our objective. Our objective is to use Photoelectric sensor controlled by an Arduino Uno to turn the coils on and off. As the sensor detects the projectile, it will send a HIGH from the Arduino to the comparator, then the comparator will amplify the signal to turn the MOSFET. After a set time, the Arduino will send a LOW to turn off the coil.
+
+***
+[**Next Page**](https://github.com/zhengd3/Iron-Man-Repulsor/wiki/2.-Code:-Part-I)
