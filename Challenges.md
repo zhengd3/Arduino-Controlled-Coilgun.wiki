@@ -5,3 +5,11 @@ First, making 2 coils were really interesting during the our report. It took one
 ![Coil prototype I](https://i.imgur.com/dzukkpe.png)
 
 _Coilgun Prototype I_
+
+![Makings of prototype II](https://i.imgur.com/K016sLo.png)
+
+_Makings of prototype II_
+
+![Prototype II](https://i.imgur.com/yjkpOd2.png)
+
+_Prototype II_
