@@ -1,4 +1,4 @@
-![](https://i.imgur.com/8YKs1t1.png)
+![](https://i.imgur.com/Tf4mxLo.png)
 
 [**[VIDEO DEMO]**](https://www.youtube.com/watch?v=Lzz16Oy43DM )
 
