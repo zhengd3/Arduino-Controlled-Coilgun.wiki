@@ -11,6 +11,20 @@
 * Wires
 * 2x 1000 Ohm Resistor
 
+# Component Description
+
+### Comparator
+
+![](https://i.imgur.com/ZaR65GT.png)
+
+The comparator is connected according to the circuit above and it will output the 24V when its positive side have larger voltage than its negative, and vice versa. A 2.5 V signal is connected to the negative side and the positive will have the input from the Arduino digital pin. In that case, when the digital pin is set to be 5v, the comparator will send the voltage obtained from the 16.8 supply to the gate of the MOSFET.
+
+### LM358
+
+![](https://i.imgur.com/Hmc0Rm3.png)
+
+The LM358 has two comparator build in one chip, which is enough for driving two MOSFET, the pin 1 is the output signal connected to the gate of MOSFET, pin 2 is connected to Arduino digital pin and pin 3 is a 2.5 signal. The pin 4 is the ground and pin 8 is the 16.8 V power supply.
+
 # Schematic
 
 ![](https://i.imgur.com/IT5ihnH.png)
